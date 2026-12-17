@@ -4,21 +4,21 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from '../components/PageHero.astro';
 import CTA from '../components/CTA.astro';
 import { services, site } from '../data/site';
-// Owner-requested offers (ADR-014). Copy comes only from the data entries; no pricing,
-// schedule, format, or outcome details until Josh supplies them.
+// Owner-requested offers (ADR-014). Copy comes only from the data entries. Semi-private
+// pricing approved by Josh 2026-12-17; personal training pricing not yet supplied.
 const offers = services.filter((s) => s.href === '/training/');
 const tel = `tel:${site.phone}`;
 ---
 
 <BaseLayout
-  title="Personal Training & Group Fitness | Synaptyx Manual Therapy"
-  description="Personal training and group fitness classes at Synaptyx Manual Therapy, formerly Total Tissue & Fitness, in Oakbrook Terrace, Illinois. Call to ask about current options and the class schedule."
+  title="Personal & Semi-Private Training | Synaptyx Manual Therapy"
+  description="One-on-one personal training and semi-private training at Synaptyx Manual Therapy, formerly Total Tissue & Fitness, in Oakbrook Terrace, Illinois. Call to ask about availability."
 >
   <PageHero
     eyebrow="02 / TRAINING"
     title="Train with purpose."
-    accent="Move together."
-    description="Alongside manual therapy and contrast therapy, we offer personal training and group fitness classes in our Oakbrook Terrace space. Give us a call to ask about current options."
+    accent="Alone or shared."
+    description="Alongside manual therapy and contrast therapy, we offer one-on-one and semi-private training in our Oakbrook Terrace space. Give us a call to ask about availability."
     ><a class="button" href={tel}>Call about training <span aria-hidden="true">→</span></a><a
       class="button button-outline"
       href="#offers">See both options <span aria-hidden="true">↓</span></a
@@ -28,11 +28,11 @@ const tel = `tel:${site.phone}`;
     <div class="section-heading">
       <div>
         <p class="eyebrow">TWO WAYS TO TRAIN</p><h2>
-          One-on-one.<br /><span class="gradient-text">Or as a group.</span>
+          One-on-one.<br /><span class="gradient-text">Or share the session.</span>
         </h2>
       </div><p>
-        For current options and the class schedule, the quickest way to find out is a call to the
-        team.
+        Semi-private training pairs you with at least one other person, each on your own program,
+        for $60 per hour. For availability, the quickest way to find out is a call to the team.
       </p>
     </div><div class="training-grid">
       {
@@ -63,8 +63,13 @@ const tel = `tel:${site.phone}`;
         Training.<br /><span class="gradient-text">Alongside the work you know.</span>
       </h2><p class="measure">
         Hands-on tissue work, movement education, and contrast therapy are already part of the
-        practice. Personal training and group classes sit alongside them, in the same Oakbrook
-        Terrace space.
+        practice. Personal and semi-private training sit alongside them, in the same Oakbrook
+        Terrace space. Looking for group fitness classes? They’re part of the <a
+          class="text-link"
+          href={site.recoveryUrl}
+          target="_blank"
+          rel="noopener noreferrer">{site.recoveryName} membership ↗</a
+        >, opening early 2027 in the same building.
       </p><ul class="fit-list">
         <li>
           <span>MANUAL THERAPY</span>Hands-on tissue work and movement education. <a
@@ -72,12 +77,11 @@ const tel = `tel:${site.phone}`;
             href={withBase('/manual-therapy/')}>Explore →</a
           >
         </li><li>
-          <span>TRAINING</span>Personal training and group fitness classes. <a
-            class="text-link"
-            href={tel}>Call to ask →</a
+          <span>TRAINING</span>Personal and semi-private training. <a class="text-link" href={tel}
+            >Call to ask →</a
           >
         </li><li>
-          <span>CONTRAST THERAPY</span>Cold plunge, hot plunge, and Swedish sauna. <a
+          <span>CONTRAST THERAPY</span>Cold plunge and Swedish sauna. <a
             class="text-link"
             href={withBase('/contrast-therapy/')}>Explore →</a
           >
