@@ -5,10 +5,12 @@ export const site = {
   familyName: 'Synaptyx',
   sisterName: 'Synaptyx Health & Performance',
   location: 'Oakbrook Terrace, Illinois',
-  address: '17W755 Butterfield Road, Oakbrook Terrace, IL 60181',
+  address: '17W755 Butterfield Road, Suite 103, Oakbrook Terrace, IL 60181',
   phone: '+12242426091',
   phoneDisplay: '(224) 242-6091',
   partnerUrl: 'https://www.synaptyxperformance.com/',
+  recoveryName: 'Synaptyx Recovery',
+  recoveryUrl: 'https://synaptyxrecovery.com/',
   description:
     'Synaptyx Manual Therapy, formerly Total Tissue & Fitness and a sister company of Synaptyx Health & Performance: personalized manual therapy, movement education, and contrast therapy in Oakbrook Terrace, Illinois.',
   sourceChecked: '2026-09-22',
@@ -91,15 +93,17 @@ export const services: ServiceEntry[] = [
     href: '/training/',
     tags: ['One-on-one', 'Oakbrook Terrace'],
   },
+  // Owner-approved 2026-12-17: semi-private training replaces the earlier "group fitness"
+  // entry. Group fitness classes belong to the Synaptyx Recovery membership.
   {
-    id: 'group-fitness',
+    id: 'semi-private-training',
     number: '03',
-    title: 'Group Fitness Classes',
-    subtitle: 'Move together.',
+    title: 'Semi-Private Training',
+    subtitle: 'Share the session.',
     description:
-      'Group fitness classes in Oakbrook Terrace. Call for the current schedule and how to join.',
+      'Train alongside at least one other person, each on your own program. $60 per hour.',
     href: '/training/',
-    tags: ['Group classes', 'Current schedule by phone'],
+    tags: ['2+ people', '$60 per hour'],
   },
   {
     id: 'contrast-therapy',
@@ -107,10 +111,10 @@ export const services: ServiceEntry[] = [
     title: 'Contrast Therapy',
     subtitle: 'Make space for recovery.',
     description:
-      'Cold plunge, hot plunge, and a 200°F Swedish sauna in our Oakbrook Terrace recovery space. A dedicated hour to complement your tissue work.',
+      'A cold plunge and a 200°F Swedish sauna in our Oakbrook Terrace recovery space. Your first session after treatment is free.',
     href: '/contrast-therapy/',
     image: media.facility,
-    tags: ['Cold plunge', 'Hot plunge', 'Swedish sauna'],
+    tags: ['Cold plunge', 'Swedish sauna'],
   },
 ];
 /** Practitioner education renders as its own home band, separate from client services. */
@@ -153,7 +157,7 @@ export const faqs = [
   {
     question: 'Is contrast therapy included?',
     answer:
-      'Right now, the tissue-work listing includes an hour of contrast therapy with the cold plunge, hot tub, and Swedish sauna. Double-check what’s included in your appointment with the team when you book.',
+      'New clients get their first contrast therapy session free after treatment. After that, it’s a $20 add-on to a treatment, or $45 for a single visit on its own. The space has a cold plunge and a 200°F Swedish sauna.',
   },
   {
     question: 'Can I discuss a specific condition?',
@@ -162,6 +166,10 @@ export const faqs = [
   },
   {
     question: 'Do you offer personal training or group classes?',
-    answer: `Yes. Personal training and group fitness classes are offered in Oakbrook Terrace alongside manual therapy and contrast therapy. Call ${site.phoneDisplay} for current options, schedule, and pricing.`,
+    answer: `We offer one-on-one personal training and semi-private training: $60 per hour, shared with at least one other person, each on your own program. Call ${site.phoneDisplay} for availability. Group fitness classes are part of the ${site.recoveryName} membership, opening early 2027 in the same building.`,
+  },
+  {
+    question: 'What is Synaptyx Recovery?',
+    answer: `${site.recoveryName} is a membership that combines group fitness classes with the Swedish sauna and cold plunge, opening early 2027 at our Oakbrook Terrace location. Founding memberships are open now at synaptyxrecovery.com.`,
   },
 ];

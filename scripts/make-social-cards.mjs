@@ -52,7 +52,7 @@ const CARDS = [
   {
     id: 'contrast-therapy',
     lines: ['Recover with intention.', 'Come back ready.'],
-    sub: 'Cold plunge, hot plunge, and Swedish sauna.',
+    sub: 'Cold plunge and Swedish sauna.',
     photo: 'images/optimized/plunge.webp',
     out: 'social-contrast-therapy.jpg',
   },

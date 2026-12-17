@@ -47,7 +47,7 @@ const sampleDrafts: Draft[] = [
   {
     title: 'Contrast therapy',
     summary: 'Make space for recovery.',
-    body: 'Cold plunge, hot plunge, and a 200°F Swedish sauna in our Oakbrook Terrace recovery space. A dedicated hour to complement your tissue work.',
+    body: 'A cold plunge and a 200°F Swedish sauna in our Oakbrook Terrace recovery space. Your first session after treatment is free.',
   },
 ];
 let inquiries = structuredClone(sampleInquiries);

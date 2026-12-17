@@ -26,6 +26,18 @@ This file preserves the public, reviewable reasoning behind the website. It is n
 
 ---
 
+### ADR-017 — Recovery launch alignment: semi-private training, contrast pricing, Recovery cross-link
+
+- **Date:** 2026-12-17
+- **Status:** Accepted
+- **Goal:** Remove contradictions between this site and synaptyxrecovery.com before the Synaptyx Recovery launch, so visitors and staff see one set of facts (owner decisions from the launch checklist review).
+- **Decision:** (1) The recovery space is described as a cold plunge and a 200°F Swedish sauna only; every hot tub / hot plunge mention and the Hot plunge step are removed. (2) The `group-fitness` service becomes `semi-private-training`: $60 per hour with at least one other person, each on their own program; group fitness classes are attributed to the Synaptyx Recovery membership. (3) The "tissue sessions include an hour of contrast therapy" promise is replaced by: first contrast session after treatment free for new clients, then a $20 add-on, or $45 as a single visit. (4) The visit address now includes Suite 103, including JSON-LD. (5) A home "Recovery membership" band, a training-page note and a new FAQ link to `site.recoveryUrl`.
+- **Rationale:** All facts are owner-stated on 2026-12-17. Shared facts stay in `src/data/site.ts`; Recovery pricing is not duplicated here so it has one source (synaptyxrecovery.com).
+- **Tradeoffs:** The Recovery link opens an external site in a new tab. Contrast pricing is now published; Vagaro listings must match.
+- **Affected:** `/`, `/training/`, `/contrast-therapy/`, `/manual-therapy/`, `/mentorship-program/`, FAQ, JSON-LD, `src/data/site.ts`, `src/layouts/BaseLayout.astro`, `src/scripts/admin.ts` (demo copy), `scripts/make-social-cards.mjs` and regenerated social cards, `README.md`, `docs/CONTENT_SOURCE_MAP.md`.
+- **Validation:** `SITE_URL=https://www.totaltissueandfitness.com BASE_PATH=/ PUBLIC_SITE_INDEXABLE=true npm run validate`; grep shows no remaining hot tub / hot plunge / included-hour copy in `src/`.
+- **Unresolved:** Owner to confirm the new contrast pricing applies now rather than from the Recovery opening date; owner to update the Vagaro tissue-work listing and add a $20 add-on / $45 single-visit service in Vagaro; owner to supply arrival/entrance directions (no building signage allowed).
+
 ### CHG-2026-12-17-swedish-sauna — Describe the sauna as a 200°F Swedish sauna
 
 - **Goal:** Describe the recovery-space sauna accurately for visitors.
