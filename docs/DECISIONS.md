@@ -26,6 +26,14 @@ This file preserves the public, reviewable reasoning behind the website. It is n
 
 ---
 
+### CHG-2026-12-17-swedish-sauna — Describe the sauna as a 200°F Swedish sauna
+
+- **Goal:** Describe the recovery-space sauna accurately for visitors.
+- **Change and rationale:** At the owner's request, every live mention of the "infrared sauna" now reads "Swedish sauna", and the sauna is described as heated to 200 degrees Fahrenheit on the Contrast Therapy step and hero, the shared contrast service summary, and the home recovery band. The step no longer says the practitioner sets the temperature, since the temperature is now stated; it says they help choose how long to stay in. No health claims were added. Historical audit docs still say "infrared" because they record the legacy site.
+- **Affected:** `/`, `/contrast-therapy/`, `/manual-therapy/`, `/mentorship-program/`, `/couples-workshop/`, `/training/`, `/admin/` demo copy (`src/scripts/admin.ts`), `src/data/site.ts` (contrast summary, tags, FAQ), `scripts/make-social-cards.mjs` and the regenerated social cards, `README.md`, `docs/CONTENT_SOURCE_MAP.md`.
+- **Validation:** No "infrared" remains in `src/`, `scripts/` or README. `npm run validate` (root hosting) passed: 11 pages, no broken local links, 12/12 tests. Contrast Therapy copy checked in the local dev preview.
+- **Unresolved:** The existing `sauna.webp` photo shows a red-lit cabin; owner to confirm it shows the current Swedish sauna or supply a new photo. Owner may also want a Celsius equivalent or sauna safety guidance.
+
 ### CHG-2026-10-22-assistant-phone — Route the business line to the assistant
 
 - **Date:** 2026-10-22

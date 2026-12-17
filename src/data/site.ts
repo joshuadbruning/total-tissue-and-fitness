@@ -107,10 +107,10 @@ export const services: ServiceEntry[] = [
     title: 'Contrast Therapy',
     subtitle: 'Make space for recovery.',
     description:
-      'Cold plunge, hot plunge, and infrared sauna in our Oakbrook Terrace recovery space. A dedicated hour to complement your tissue work.',
+      'Cold plunge, hot plunge, and a 200°F Swedish sauna in our Oakbrook Terrace recovery space. A dedicated hour to complement your tissue work.',
     href: '/contrast-therapy/',
     image: media.facility,
-    tags: ['Cold plunge', 'Hot plunge', 'Infrared sauna'],
+    tags: ['Cold plunge', 'Hot plunge', 'Swedish sauna'],
   },
 ];
 /** Practitioner education renders as its own home band, separate from client services. */
@@ -153,7 +153,7 @@ export const faqs = [
   {
     question: 'Is contrast therapy included?',
     answer:
-      'Right now, the tissue-work listing includes an hour of contrast therapy with the cold plunge, hot tub, and infrared sauna. Double-check what’s included in your appointment with the team when you book.',
+      'Right now, the tissue-work listing includes an hour of contrast therapy with the cold plunge, hot tub, and Swedish sauna. Double-check what’s included in your appointment with the team when you book.',
   },
   {
     question: 'Can I discuss a specific condition?',

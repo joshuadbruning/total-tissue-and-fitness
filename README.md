@@ -45,7 +45,7 @@ SITE_URL=https://www.totaltissueandfitness.com BASE_PATH=/ PUBLIC_SITE_INDEXABLE
 | `/`                    | Services, approach, recovery, practitioners, workshop, testimonials, FAQs    |
 | `/manual-therapy/`     | Assessment, tissue techniques, movement education, original explainer        |
 | `/training/`           | Personal training and group fitness classes; call-to-ask until details exist |
-| `/contrast-therapy/`   | Cold plunge, hot plunge, infrared sauna, original photos and explainer       |
+| `/contrast-therapy/`   | Cold plunge, hot plunge, Swedish sauna, original photos and explainer       |
 | `/mentorship-program/` | Practitioner program overview and inquiry pathway                            |
 | `/couples-workshop/`   | Original workshop offering, equipment, published price                       |
 | `/book/`               | Live Vagaro booking and gift cards; smaller links to About and Staff         |
